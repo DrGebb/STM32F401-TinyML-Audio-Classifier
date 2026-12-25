@@ -120,3 +120,12 @@ Code = 18268   RO-data = 4492   RW-data = 172   ZI-data = 24812
 ```
 
 The `Font_11x18` OLED bitmap font occupies approximately **3,420 bytes (3.34 KB)** of read-only Flash memory.
+
+---
+## Toolchain License Notice
+
+This project is built with Keil MDK v6 (Arm Compiler for Embedded 6.24) and CMSIS-Toolbox.
+
+Arm tools are free for **non-commercial** use under the MDK-Community edition; **commercial use requires a paid Arm license** (MDK Essential / Professional):
+
+[**Keil MDK**](https://www.keil.arm.com/keil-mdk)
