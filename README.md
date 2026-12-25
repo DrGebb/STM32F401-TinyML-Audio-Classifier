@@ -122,10 +122,27 @@ Code = 18268   RO-data = 4492   RW-data = 172   ZI-data = 24812
 The `Font_11x18` OLED bitmap font occupies approximately **3,420 bytes (3.34 KB)** of read-only Flash memory.
 
 ---
-## Toolchain License Notice
+## License
 
-This project is built with Keil MDK v6 (Arm Compiler for Embedded 6.24) and CMSIS-Toolbox.
+Copyright (c) 2026 DrGebb
 
-Arm tools are free for **non-commercial** use under the MDK-Community edition; **commercial use requires a paid Arm license** (MDK Essential / Professional):
+My original code in this repository (`app_main.c`, the LL drivers in `lib/`, excluding `NanoEdgeAI.h`) and this documentation are released under the MIT License, see [LICENSE](LICENSE).
 
-[**Keil MDK**](https://www.keil.arm.com/keil-mdk)
+### Third-party components
+
+Third-party files remain under their own licenses and are not relicensed under MIT:
+
+- `NanoEdgeAI.h`: STMicroelectronics, see the license in its header.
+- `ssd1306_LL/`: based on [afiskon/stm32-ssd1306](https://github.com/afiskon/stm32-ssd1306) (MIT), adapted to LL. Font files keep the notices in their headers.
+- `STM32CubeMX/` and `RTE/`: see file headers and the accompanying `LICENSE.txt` files.
+- CMSIS Packs are not included and are downloaded at build time under their own licenses.
+
+### NanoEdge AI library
+
+The classifier was generated with NanoEdge AI Studio. The library `libneai.a` is not included: generate your own and place it in `f401_tinyml1/lib/src/`.
+
+### Toolchain notice
+
+Built with Keil MDK v6 (CMSIS-Toolbox, Arm Compiler for Embedded 6.24) under the MDK-Community (non-commercial) license. Commercial use requires a paid Arm license (MDK Essential / Professional), see [Keil MDK](https://www.keil.arm.com/keil-mdk).
+
+No prebuilt firmware is distributed. This notice covers the build tools only and does not affect the license of the code in this repository.
